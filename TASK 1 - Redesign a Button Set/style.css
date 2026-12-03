@@ -1,0 +1,124 @@
+/* Page background */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #434690;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+/* White card in the center */
+.heading {
+    text-align: center;
+    padding: 0 15px;
+}
+
+.heading h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #c4b5fd;
+    font-size: 15px;
+    margin-top: 0;
+}
+.button-card {
+    width: 90%;
+    max-width: 390px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    padding: 40px 28px;
+    border-radius: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Two buttons in each row */
+.button-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+/* Common button design */
+.btn {
+    width: 100%;
+    padding: 13px 5px;
+
+    border: 3px solid #ffffff;
+    border-radius: 50px;
+
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.18);
+    transition: all 0.25s ease;
+}
+
+/* Pink buttons */
+.pink {
+    background: #f20b70;
+}
+
+/* Turquoise buttons */
+.turquoise {
+    background: #08bfc8;
+}
+
+/* Yellow buttons */
+.yellow {
+    background: #ffb400;
+}
+
+/* Purple buttons */
+.purple {
+    background: #8060bd;
+}
+
+/* Hover effect */
+.btn:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.08);
+    box-shadow: 0 9px 14px rgba(0, 0, 0, 0.22);
+}
+
+/* Pressed effect */
+.btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18);
+}
+
+/* Mobile screen adjustment */
+@media (max-width: 400px) {
+    .button-card {
+        padding: 30px 18px;
+        gap: 22px;
+    }
+
+    .button-row {
+        gap: 12px;
+    }
+
+    .btn {
+        font-size: 10px;
+        padding: 12px 3px;
+    }
+}

@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #edf1e9;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+}
+
+.email-container {
+    max-width: 680px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #ffffff;
+}
+
+.header h2 {
+    color: #45634c;
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+.header p {
+    color: #879b83;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    background: #f3f5ef;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    padding: 35px 40px;
+}
+
+.subtitle {
+    color: #779477;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: #344d39;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    color: #687568;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background: #58775c;
+    color: white;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 5px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.button:hover {
+    background: #344d39;
+}
+
+/* WELCOME */
+
+.welcome {
+    text-align: center;
+    padding: 40px 45px;
+}
+
+.welcome h2 {
+    color: #45634c;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #707a70;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    gap: 20px;
+    padding: 25px 35px 40px;
+    background: #f3f6f0;
+}
+
+.feature {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+}
+
+.feature h3 {
+    color: #45634c;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #778176;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #344d39;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2.5;
+    font-size: 12px;
+}
+
+.footer h3 {
+    font-family: Georgia, serif;
+    letter-spacing: 4px;
+    font-size: 20px;
+}
+
+.footer p:last-child {
+    color: #c5d0c3;
+    font-size: 11px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .header h2 {
+        font-size: 25px;
+    }
+
+    .hero img {
+        height: 190px;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .welcome {
+        padding: 30px 22px;
+    }
+
+    .features {
+        flex-direction: column;
+        gap: 5px;
+        padding: 20px;
+    }
+
+    .feature {
+        padding: 12px;
+    }
+
+}
+
